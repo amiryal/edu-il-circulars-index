@@ -1,0 +1,30 @@
+/* AI DISCLOSURE: The draft for this stylesheet was curated and adapted manually
+   by the author from generated outputs in a chat with https://duck.ai/.
+*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font: 15px/1.5 system-ui, sans-serif;
+    color: #263238;
+    background: #fff;
+}
+
+th,
+td {
+    padding: 12px 16px;
+    text-align: start;
+    border-bottom: 1px solid #e8ecef;
+}
+
+th {
+    color: #64727c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+tbody tr:hover {
+    background: #f7f9fa;
+}

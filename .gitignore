@@ -1,0 +1,5 @@
+# nix build output
+/result
+
+# runtime artefacts
+/output
